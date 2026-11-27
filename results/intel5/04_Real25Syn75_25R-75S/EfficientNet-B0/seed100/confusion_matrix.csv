@@ -1,0 +1,6 @@
+,buildings,forest,mountain,sea,street
+buildings,82,0,1,2,2
+forest,0,94,1,0,0
+mountain,0,0,100,5,0
+sea,1,0,2,98,1
+street,6,0,0,0,94

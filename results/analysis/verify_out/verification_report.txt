@@ -1,0 +1,161 @@
+Verification report: paper value vs value recomputed from the saved results
+================================================================================================
+OK    Caltech-44: mean synthetic contribution, all shares (points)   paper     -0.03   recomputed    -0.0307
+OK    Caltech-44: 95% CI lower                                       paper     -0.38   recomputed    -0.3793
+OK    Caltech-44: 95% CI upper                                       paper      0.31   recomputed     0.3126
+OK    Caltech-44: mean contribution at 75% real                      paper      0.08   recomputed     0.0769
+OK    Caltech-44:   95% CI lower at 75%                              paper     -0.22   recomputed    -0.2152
+OK    Caltech-44:   95% CI upper at 75%                              paper      0.38   recomputed     0.3843
+OK    Caltech-44: mean contribution at 50% real                      paper     -0.11   recomputed    -0.1076
+OK    Caltech-44:   95% CI lower at 50%                              paper     -0.58   recomputed    -0.5842
+OK    Caltech-44:   95% CI upper at 50%                              paper      0.35   recomputed     0.3536
+OK    Caltech-44: mean contribution at 25% real                      paper     -0.06   recomputed    -0.0615
+OK    Caltech-44:   95% CI lower at 25%                              paper     -0.62   recomputed    -0.6153
+OK    Caltech-44:   95% CI upper at 25%                              paper      0.49   recomputed     0.4919
+OK    Caltech-44: removal cost at 75% real                           paper     -0.33   recomputed    -0.3305
+OK    Caltech-44: removal cost at 50% real                           paper      -0.7   recomputed    -0.6995
+OK    Caltech-44: removal cost at 25% real                           paper     -1.66   recomputed    -1.6603
+OK    Caltech-44: recovery ratio, all shares (%)                     paper      -3.4   recomputed    -3.4286
+OK    Caltech-44:   CI lower (%)                                     paper       -55   recomputed   -55.1053
+OK    Caltech-44:   CI upper (%)                                     paper        31   recomputed    31.0225
+OK    Caltech-44: recovery ratio at 25% (%)                          paper      -3.7   recomputed    -3.7037
+OK    Caltech-44:   CI lower (%)                                     paper       -45   recomputed   -45.4595
+OK    Caltech-44:   CI upper (%)                                     paper        27   recomputed    26.9239
+OK    Caltech-44: recovery ratio at 50% (%)                          paper       -15   recomputed   -15.3846
+OK    Caltech-44: recovery ratio at 75% (%)                          paper        23   recomputed    23.2558
+OK    Caltech-44: single-run |contribution| (points)                 paper      0.29   recomputed     0.2921
+OK    Caltech-44: seed-to-seed change (points)                       paper      0.24   recomputed     0.2402
+OK    Caltech-44: permutation p, single run vs reseed                paper      0.49   recomputed     0.4912
+OK    Caltech-44: seed-mean |contribution|                           paper      0.22   recomputed     0.2203
+OK    Caltech-44: expected noise of a two-run mean                   paper      0.17   recomputed     0.1698
+OK    Caltech-44: sign agree                                         paper         5   recomputed     5.0000
+OK    Caltech-44: sign opposite                                      paper         5   recomputed     5.0000
+OK    Caltech-44: sign zero in a seed                                paper         5   recomputed     5.0000
+OK    Caltech-44: smallest permutation p of a contribution           paper      0.08   recomputed     0.0801
+OK    Caltech-44: contributions equivalent within 1 point (of 15)    paper        11   recomputed    11.0000
+OK    Caltech-44: learning-curve slope per doubling                  paper      0.82   recomputed     0.8189
+OK    Caltech-44: learning-curve R^2                                 paper     0.993   recomputed     0.9926
+OK    Caltech-44: n_eq at 75%                                        paper       257   recomputed   256.7959
+OK    Caltech-44: E best case at 75%                                 paper       0.9   recomputed     0.8804
+OK    Caltech-44: n_eq at 50%                                        paper      -222   recomputed  -221.8294
+OK    Caltech-44: E best case at 50%                                 paper       2.9   recomputed     2.8854
+OK    Caltech-44: n_eq at 25%                                        paper       -64   recomputed   -64.1575
+OK    Caltech-44: E best case at 25%                                 paper       5.9   recomputed     5.8897
+OK    Caltech-44: E at 75%                                           paper       5.0   recomputed     5.0351
+OK    Caltech-44: synthetic-only accuracy min                        paper     81.86   recomputed    81.8601
+OK    Caltech-44: synthetic-only accuracy max                        paper     97.43   recomputed    97.4251
+OK    Caltech-44: synthetic-only retention min (%)                   paper      87.4   recomputed    87.3667
+OK    Caltech-44: synthetic-only retention max (%)                   paper      98.6   recomputed    98.5998
+OK    Caltech-44: backbone Spearman rho                              paper       1.0   recomputed     1.0000
+OK    Caltech-44: backbone exact p                                   paper     0.017   recomputed     0.0167
+OK    Caltech-44: churn fixed                                        paper       526   recomputed   526.0000
+OK    Caltech-44: churn new                                          paper       538   recomputed   538.0000
+OK    Caltech-44: churn reseed_fixed                                 paper       361   recomputed   361.0000
+OK    Caltech-44: churn reseed_new                                   paper       361   recomputed   361.0000
+OK    Caltech-44: oracle gain min                                    paper     -0.04   recomputed    -0.0384
+OK    Caltech-44: oracle gain max                                    paper      0.46   recomputed     0.4612
+OK    Caltech-44: best epoch of 25R                                  paper      13.2   recomputed    13.2000
+OK    Caltech-44: val. change over last 3 epochs, 25R                paper      0.41   recomputed     0.4074
+OK    Intel-5: mean synthetic contribution, all shares (points)      paper      0.16   recomputed     0.1568
+OK    Intel-5: 95% CI lower                                          paper      -0.2   recomputed    -0.2045
+OK    Intel-5: 95% CI upper                                          paper      0.52   recomputed     0.5181
+OK    Intel-5: mean contribution at 75% real                         paper      0.14   recomputed     0.1431
+OK    Intel-5:   95% CI lower at 75%                                 paper     -0.33   recomputed    -0.3272
+OK    Intel-5:   95% CI upper at 75%                                 paper      0.61   recomputed     0.6135
+OK    Intel-5: mean contribution at 50% real                         paper      0.04   recomputed     0.0409
+OK    Intel-5:   95% CI lower at 50%                                 paper     -0.53   recomputed    -0.5317
+OK    Intel-5:   95% CI upper at 50%                                 paper      0.61   recomputed     0.6135
+OK    Intel-5: mean contribution at 25% real                         paper      0.29   recomputed     0.2863
+OK    Intel-5:   95% CI lower at 25%                                 paper     -0.29   recomputed    -0.2863
+OK    Intel-5:   95% CI upper at 25%                                 paper      0.86   recomputed     0.8589
+OK    Intel-5: removal cost at 75% real                              paper     -0.29   recomputed    -0.2863
+OK    Intel-5: removal cost at 50% real                              paper     -0.43   recomputed    -0.4294
+OK    Intel-5: removal cost at 25% real                              paper     -1.12   recomputed    -1.1247
+OK    Intel-5: recovery ratio, all shares (%)                        paper        26   recomputed    25.5556
+OK    Intel-5:   CI lower (%)                                        paper       -86   recomputed   -86.1294
+OK    Intel-5:   CI upper (%)                                        paper       120   recomputed   120.0000
+OK    Intel-5: recovery ratio at 25% (%)                             paper        25   recomputed    25.4545
+OK    Intel-5:   CI lower (%)                                        paper       -36   recomputed   -36.0091
+OK    Intel-5:   CI upper (%)                                        paper        80   recomputed    80.3336
+OK    Intel-5: recovery ratio at 50% (%)                             paper        10   recomputed     9.5238
+OK    Intel-5: recovery ratio at 75% (%)                             paper        50   recomputed    50.0000
+OK    Intel-5: single-run |contribution| (points)                    paper      0.35   recomputed     0.3476
+OK    Intel-5: seed-to-seed change (points)                          paper      0.33   recomputed     0.3323
+OK    Intel-5: permutation p, single run vs reseed                   paper      0.89   recomputed     0.8885
+OK    Intel-5: seed-mean |contribution|                              paper      0.27   recomputed     0.2658
+OK    Intel-5: expected noise of a two-run mean                      paper      0.23   recomputed     0.2350
+OK    Intel-5: sign agree                                            paper         5   recomputed     5.0000
+OK    Intel-5: sign opposite                                         paper         5   recomputed     5.0000
+OK    Intel-5: sign zero in a seed                                   paper         5   recomputed     5.0000
+OK    Intel-5: smallest permutation p of a contribution              paper      0.21   recomputed     0.2077
+OK    Intel-5: contributions equivalent within 1 point (of 15)       paper         4   recomputed     4.0000
+OK    Intel-5: learning-curve slope per doubling                     paper      0.54   recomputed     0.5439
+OK    Intel-5: learning-curve R^2                                    paper     0.974   recomputed     0.9736
+OK    Intel-5: n_eq at 75%                                           paper       294   recomputed   293.7784
+OK    Intel-5: E best case at 75%                                    paper       0.3   recomputed     0.2816
+OK    Intel-5: n_eq at 50%                                           paper        52   recomputed    52.3794
+OK    Intel-5: E best case at 50%                                    paper       0.8   recomputed     0.8436
+OK    Intel-5: n_eq at 25%                                           paper       216   recomputed   215.7429
+OK    Intel-5: E best case at 25%                                    paper       1.5   recomputed     1.5072
+OK    Intel-5: E at 75%                                              paper       1.7   recomputed     1.6679
+OK    Intel-5: synthetic-only accuracy min                           paper     89.06   recomputed    89.0593
+OK    Intel-5: synthetic-only accuracy max                           paper     96.22   recomputed    96.2168
+OK    Intel-5: synthetic-only retention min (%)                      paper      91.9   recomputed    91.8776
+OK    Intel-5: synthetic-only retention max (%)                      paper      98.2   recomputed    98.2255
+OK    Intel-5: backbone Spearman rho                                 paper      0.87   recomputed     0.8721
+OK    Intel-5: backbone exact p                                      paper       0.1   recomputed     0.1000
+OK    Intel-5: churn fixed                                           paper       154   recomputed   154.0000
+OK    Intel-5: churn new                                             paper       131   recomputed   131.0000
+OK    Intel-5: churn reseed_fixed                                    paper       109   recomputed   109.0000
+OK    Intel-5: churn reseed_new                                      paper       109   recomputed   109.0000
+OK    Intel-5: oracle gain min                                       paper       0.3   recomputed     0.3067
+OK    Intel-5: oracle gain max                                       paper       0.8   recomputed     0.8180
+OK    Intel-5: best epoch of 25R                                     paper      10.3   recomputed    10.3000
+OK    Intel-5: val. change over last 3 epochs, 25R                   paper       0.7   recomputed     0.6953
+OK    Abstract: retention at 75% synthetic, min (%)                  paper      96.1   recomputed    96.1034
+OK    Abstract: retention at 75% synthetic, max (%)                  paper      99.6   recomputed    99.5825
+OK    Abstract: retention of 25R, min (%)                            paper      97.3   recomputed    97.2929
+OK    Abstract: retention of 25R, max (%)                            paper      99.5   recomputed    99.4781
+OK    Caltech-44: fidelity vs replacement rho at 25%                 paper      0.53   recomputed     0.5321
+OK    Caltech-44: partial rho (replacement) at 25%                   paper      0.61   recomputed     0.6112
+OK    Caltech-44: fidelity vs contribution rho at 25%                paper      0.26   recomputed     0.2560
+OK    Caltech-44: fidelity vs contribution rho at 50%                paper      0.03   recomputed     0.0323
+OK    Caltech-44: fidelity vs contribution rho at 75%                paper      0.09   recomputed     0.0917
+OK    Caltech-44: p of fidelity vs contribution at 25%               paper     0.093   recomputed     0.0934
+OK    Caltech-44: partial rho (contribution) at 25%                  paper      0.38   recomputed     0.3791
+OK    Caltech-44: partial p (contribution) at 25%                    paper     0.012   recomputed     0.0122
+OK    Caltech-44: classes gained at 25%                              paper        21   recomputed    21.0000
+OK    Caltech-44: classes lost at 25%                                paper        16   recomputed    16.0000
+OK    Caltech-44: models differing from 100R after Holm, 75R/25S     paper         0   recomputed     0.0000
+OK    Caltech-44: models differing from 100R after Holm, 50R/50S     paper         2   recomputed     2.0000
+OK    Caltech-44: models differing from 100R after Holm, 25R/75S     paper         3   recomputed     3.0000
+OK    Caltech-44: models differing from 100R after Holm, 75R         paper         0   recomputed     0.0000
+OK    Caltech-44: models differing from 100R after Holm, 50R         paper         1   recomputed     1.0000
+OK    Caltech-44: models differing from 100R after Holm, 25R         paper         3   recomputed     3.0000
+OK    Caltech-44: models differing from 100R after Holm, 100S        paper         5   recomputed     5.0000
+OK    Intel-5: models differing from 100R after Holm, 75R/25S        paper         0   recomputed     0.0000
+OK    Intel-5: models differing from 100R after Holm, 50R/50S        paper         0   recomputed     0.0000
+OK    Intel-5: models differing from 100R after Holm, 25R/75S        paper         0   recomputed     0.0000
+OK    Intel-5: models differing from 100R after Holm, 75R            paper         0   recomputed     0.0000
+OK    Intel-5: models differing from 100R after Holm, 50R            paper         0   recomputed     0.0000
+OK    Intel-5: models differing from 100R after Holm, 25R            paper         1   recomputed     1.0000
+OK    Intel-5: models differing from 100R after Holm, 100S           paper         2   recomputed     2.0000
+OK    Caltech-44: equivalent to 100R within 1 point, 75R/25S         paper         5   recomputed     5.0000
+OK    Caltech-44: equivalent to 100R within 1 point, 50R/50S         paper         3   recomputed     3.0000
+OK    Caltech-44: equivalent to 100R within 1 point, 25R/75S         paper         0   recomputed     0.0000
+OK    Caltech-44: equivalent to 100R within 1 point, 75R             paper         5   recomputed     5.0000
+OK    Caltech-44: equivalent to 100R within 1 point, 50R             paper         3   recomputed     3.0000
+OK    Caltech-44: equivalent to 100R within 1 point, 25R             paper         0   recomputed     0.0000
+OK    Intel-5: Holm p, EfficientNet-B0 25R vs 100R                   paper     0.026   recomputed     0.0264
+OK    Intel-5: Holm p, EfficientNet-B0 25R/75S vs 100R               paper       1.0   recomputed     1.0000
+OK    Intel-5: uncorrected p, EfficientNet-B0 25R/75S vs 100R        paper     0.038   recomputed     0.0384
+OK    Caltech-44: smallest single-seed McNemar p, seed 42            paper      0.18   recomputed     0.1839
+OK    Intel-5: smallest single-seed McNemar p, both seeds            paper      0.17   recomputed     0.1671
+================================================================================================
+151 of 151 values agree at the precision printed in the paper.
+[caltech44] max |accuracy from predictions - metrics.json| = 1.42e-14
+[caltech44] comparisons with 100R significant after Holm (image-level permutation test): {'75R/25S': 0, '50R/50S': 2, '25R/75S': 3, '75R': 0, '50R': 1, '25R': 3, '100S': 5}  (smallest possible Holm p = 0.0017)
+[caltech44] single-seed McNemar tests with p < 0.05 (uncorrected): [[50, 'EfficientNet-B0', 'mcnemar_p_s100', 0.047524889256531824], [25, 'EfficientNet-B0', 'mcnemar_p_s100', 0.03960823767054588]]
+[intel5] max |accuracy from predictions - metrics.json| = 1.42e-14
+[intel5] comparisons with 100R significant after Holm (image-level permutation test): {'75R/25S': 0, '50R/50S': 0, '25R/75S': 0, '75R': 0, '50R': 0, '25R': 1, '100S': 2}  (smallest possible Holm p = 0.0017)
+[intel5] single-seed McNemar tests with p < 0.05 (uncorrected): []

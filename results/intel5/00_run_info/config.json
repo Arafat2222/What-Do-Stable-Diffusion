@@ -1,0 +1,116 @@
+{
+  "DATA_ROOT": "data/intel5",
+  "VAL_DIR": "data/intel5/Val",
+  "SAVE_ROOT": "data/intel5",
+  "RESULTS": "outputs/intel5/Results",
+  "SETTINGS": [
+    [
+      "01_RealAll_100R-0S",
+      "RealAll",
+      100,
+      0,
+      "mixture"
+    ],
+    [
+      "02_Real75Syn25_75R-25S",
+      "Real75Syn25",
+      75,
+      25,
+      "mixture"
+    ],
+    [
+      "03_Real50Syn50_50R-50S",
+      "Real50Syn50",
+      50,
+      50,
+      "mixture"
+    ],
+    [
+      "04_Real25Syn75_25R-75S",
+      "Real25Syn75",
+      25,
+      75,
+      "mixture"
+    ],
+    [
+      "05_Real75only_75R-0S",
+      "Real75",
+      75,
+      0,
+      "real_only"
+    ],
+    [
+      "06_Real50only_50R-0S",
+      "Real50",
+      50,
+      0,
+      "real_only"
+    ],
+    [
+      "07_Real25only_25R-0S",
+      "Real25",
+      25,
+      0,
+      "real_only"
+    ],
+    [
+      "08_AllSyn_0R-100S",
+      "AllSyn",
+      0,
+      100,
+      "syn_only"
+    ]
+  ],
+  "BASELINE": "RealAll",
+  "MODELS": {
+    "EfficientNet-B0": [
+      "torchvision",
+      "efficientnet_b0"
+    ],
+    "ConvNeXtV2-T": [
+      "timm",
+      "convnextv2_tiny.fcmae_ft_in1k"
+    ],
+    "InceptionNeXt-T": [
+      "timm",
+      "inception_next_tiny.sail_in1k"
+    ],
+    "SwinV2-S": [
+      "timm",
+      "swinv2_cr_small_224.sw_in1k"
+    ],
+    "EVA-02-B": [
+      "timm",
+      "eva02_base_patch14_224.mim_in22k"
+    ]
+  },
+  "SEEDS": [
+    42,
+    100
+  ],
+  "IMG_SIZE": 224,
+  "BATCH_SIZE": 32,
+  "EPOCHS": 15,
+  "UNFREEZE_EPOCH": 5,
+  "LR_HEAD": 0.001,
+  "LR_BACKBONE": 0.0001,
+  "WEIGHT_DECAY": 0.0001,
+  "DROPOUT": 0.4,
+  "PLATEAU_FACTOR": 0.5,
+  "PLATEAU_PATIENCE": 2,
+  "USE_AMP": true,
+  "NUM_WORKERS": 0,
+  "SAVE_WEIGHTS": true,
+  "KEEP_CHECKPOINT": false,
+  "SHOW_BATCH_BAR": true,
+  "ALLOW_CPU": false,
+  "EQ_MARGINS": [
+    1.0,
+    2.0
+  ],
+  "N_BOOT": 2000,
+  "ECE_BINS": 15,
+  "INFO_DIR": "outputs/intel5/Results/00_run_info",
+  "SUMMARY_DIR": "outputs/intel5/Results/99_summary",
+  "started": "2026-11-23T00:32:51"
+}

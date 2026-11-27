@@ -1,0 +1,11 @@
+Runs analysed: 80 | models: 5 | training sets: 8 | seeds: 2
+Real75Syn25 : retention 99.37-100.08% | diff -0.61 to +0.08 pts | equiv@1pt 8/10 | equiv@2pt 10/10 | McNemar p<0.05 (Holm) 0/10
+Real50Syn50 : retention 97.87-100.00% | diff -2.00 to +0.00 pts | equiv@1pt 2/10 | equiv@2pt 8/10 | McNemar p<0.05 (Holm) 0/10
+Real25Syn75 : retention 95.98-99.45% | diff -3.77 to -0.54 pts | equiv@1pt 0/10 | equiv@2pt 4/10 | McNemar p<0.05 (Holm) 4/10
+Real75      : retention 99.21-99.92% | diff -0.77 to -0.08 pts | equiv@1pt 7/10 | equiv@2pt 10/10 | McNemar p<0.05 (Holm) 0/10
+Real50      : retention 98.28-99.84% | diff -1.61 to -0.15 pts | equiv@1pt 3/10 | equiv@2pt 9/10 | McNemar p<0.05 (Holm) 1/10
+Real25      : retention 96.89-99.45% | diff -2.92 to -0.54 pts | equiv@1pt 0/10 | equiv@2pt 4/10 | McNemar p<0.05 (Holm) 4/10
+AllSyn      : retention 87.36-98.99% | diff -11.84 to -1.00 pts | equiv@1pt 0/10 | equiv@2pt 1/10 | McNemar p<0.05 (Holm) 9/10
+Synthetic added in Real75Syn25: gain -0.38 to +0.38 pts (mean +0.08); significant (Holm) 0/10
+Synthetic added in Real50Syn50: gain -1.46 to +0.31 pts (mean -0.11); significant (Holm) 0/10
+Synthetic added in Real25Syn75: gain -1.61 to +0.77 pts (mean -0.06); significant (Holm) 0/10

@@ -1,0 +1,45 @@
+Image quality of the synthetic pool: caltech44
+========================================================================
+images: real train 5113, synthetic 4782, real validation 1301; 44 classes analysed; runtime 6.1 min
+
+Whole task (synthetic vs real train | reference: real validation vs real train)
+  FID (Inception)           34.43 |    25.18
+  FD  (DINOv2)              0.235 |    0.088
+
+Mean over classes (synthetic | real validation reference)
+  KID x1000 (Inception)      38.767 |    -0.181
+  KID x1000 (DINOv2)          0.628 |    -0.000
+  precision                   0.671 |     0.868
+  recall                      0.240 |     0.883
+  density                     0.583 |     0.963
+  coverage                    0.411 |     0.672
+  diversity (1-cos)           0.402 |     0.529
+  nearest-real distance       0.285 |     0.226
+  near-duplicate rate         0.000 |     0.017
+  diversity ratio synthetic / real train: 0.798 (range 0.264-1.357)
+  CLIP score                  30.23 |     29.57 (real train 29.57)
+  CLIP zero-shot acc. %       98.24 |     94.62 (real train 94.70)
+  low-level (median, synthetic | real train): sharpness 1838.1 | 1496.9, brightness 112.4 | 128.0, contrast 57.7 | 57.7, colourfulness 49.5 | 36.1
+
+Classes with the lowest precision (least realistic synthetic images):
+  watch 0.04, kangaroo 0.08, cormorant 0.10, airplanes 0.14, goose 0.22
+Classes with the lowest coverage (synthetic images miss most of the real variety):
+  watch 0.03, cockroach 0.05, grasshopper 0.06, airplanes 0.07, cormorant 0.07
+
+Spearman correlation with the class results of the paper (p in brackets):
+  measure                                     100S     contribution_25     contribution_50     contribution_75      replacement_25      replacement_50      replacement_75
+  KID_dino_syn                      -0.11 (0.465)      -0.29 (0.053)      -0.15 (0.335)      -0.04 (0.794)      -0.10 (0.498)      -0.13 (0.413)       0.01 (0.930)
+  KID_incep_syn                     -0.04 (0.800)      -0.17 (0.281)      -0.01 (0.947)       0.07 (0.673)      -0.12 (0.439)       0.05 (0.762)       0.10 (0.520)
+  clip_score_syn                     0.11 (0.485)       0.46 (0.002)       0.23 (0.131)       0.22 (0.161)       0.26 (0.094)       0.16 (0.291)       0.20 (0.194)
+  clip_zeroshot_acc_syn              0.20 (0.195)       0.07 (0.653)      -0.19 (0.225)       0.08 (0.620)      -0.02 (0.875)      -0.04 (0.811)      -0.04 (0.814)
+  coverage_syn                      -0.08 (0.592)      -0.02 (0.921)      -0.15 (0.331)      -0.22 (0.150)      -0.12 (0.453)      -0.13 (0.390)      -0.28 (0.068)
+  density_syn                       -0.20 (0.196)      -0.17 (0.269)      -0.22 (0.147)      -0.23 (0.132)      -0.17 (0.274)      -0.14 (0.357)      -0.28 (0.069)
+  diversity_ratio_syn_real           0.11 (0.468)       0.18 (0.250)       0.03 (0.841)       0.15 (0.326)       0.04 (0.780)       0.00 (0.997)       0.13 (0.405)
+  duplicate_rate_syn                  nan (nan)        nan (nan)        nan (nan)        nan (nan)        nan (nan)        nan (nan)        nan (nan)
+  novelty_ratio_syn_val              0.13 (0.388)       0.17 (0.267)       0.08 (0.620)       0.10 (0.536)       0.16 (0.287)       0.06 (0.716)       0.16 (0.291)
+  precision_syn                     -0.18 (0.255)      -0.27 (0.075)      -0.33 (0.027)      -0.37 (0.014)      -0.19 (0.228)      -0.23 (0.129)      -0.41 (0.005)
+  recall_syn                         0.03 (0.842)      -0.02 (0.876)      -0.16 (0.291)       0.01 (0.946)       0.00 (0.999)      -0.08 (0.618)       0.03 (0.842)
+
+Reading guide: compare every synthetic number with the real-validation reference. Synthetic images
+that are realistic but redundant show high precision/density, coverage and recall below the reference,
+diversity ratio below 1 and a nearest-real distance below the validation reference.
