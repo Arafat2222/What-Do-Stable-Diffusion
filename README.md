@@ -107,7 +107,7 @@ The original runs used one NVIDIA RTX 4090 (24 GB), Python 3.11, PyTorch 2.5.1 a
 
 ## Synthetic images
 
-All 4,782 Caltech-44 and 1,958 Intel-5 synthetic images are released with the article. **[Link withheld for review.]**
+All 4,782 Caltech-44 and 1,958 Intel-5 synthetic images are released with the article. **[https://zenodo.org/records/24582276]**
 
 ## License
 
