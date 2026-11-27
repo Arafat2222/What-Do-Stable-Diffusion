@@ -74,9 +74,7 @@ results/
     verify_out/                   outputs of verify_stats.py, incl. verification_report.txt
     extra_stats_out/              outputs of extra_stats.py
     image_quality_out/            outputs of image_quality.py
-docs/
-  RESULTS.md                      where each table and number of the paper comes from
-  DATA.md                         datasets, folder layout and how the training sets are built
+
 ```
 
 Model weights (`*.pth`) and per-image probability files are not included; every reported number can be recomputed from the files above.
