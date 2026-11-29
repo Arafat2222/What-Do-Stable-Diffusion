@@ -1,7 +1,7 @@
 # What Do Stable Diffusion v1.5 Images Really Add When They Replace Real Training Data?
 
 Code, per-run results and analysis outputs for the paper
-*"What Do Stable Diffusion v1.5 Images Really Add When They Replace Real Training Data? Evidence from Object and Scene Classification"* (under review).
+*"Quantifying the Value of Synthetic Data: A Controlled Evaluation of Real-Image Replacement in Classification"* (under review).
 
 > This repository is anonymised for double-blind review. Author names, affiliations and the final repository link are withheld.
 
