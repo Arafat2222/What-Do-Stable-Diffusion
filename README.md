@@ -3,7 +3,7 @@
 Code, per-run results and analysis outputs for the paper
 *"Quantifying the Value of Synthetic Data: A Controlled Evaluation of Real-Image Replacement in Classification"*.
 
-> This repository is anonymised for double-blind review. Author names, affiliations and the final repository link are withheld.
+
 
 ## What the study does
 
